@@ -1,0 +1,27 @@
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Virtual machine files
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.iso
+
+# Logs and packet captures
+*.log
+*.evtx
+*.pcap
+*.pcapng
+
+# Operating system files
+.DS_Store
+Thumbs.db
